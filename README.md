@@ -117,15 +117,11 @@ understand, and interact with the world.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hadolking&show_icons=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Hadolking&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=CCCCCC"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hadolking&layout=compact&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Hadolking&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC"/>
 
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hadolking&bg_color=000000&color=FFFFFF&line=AAAAAA&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
+<br/><br/>
 
 ---
 
