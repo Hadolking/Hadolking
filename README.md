@@ -110,21 +110,3 @@ understand, and interact with the world.
 <img src="https://img.shields.io/badge/CUDA-000000?style=for-the-badge&logo=nvidia&logoColor=white"/>
 
 </div>
-
----
-
-<div align="center">
-
-### Building Intelligence That Acts.
-
-*From perception to action.*
-<br/>
-*From imitation to understanding.*
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Hadolking&label=PROFILE+VIEWS&color=000000&style=flat-square"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%"/>
-
-</div>
