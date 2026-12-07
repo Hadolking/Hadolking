@@ -113,18 +113,6 @@ understand, and interact with the world.
 
 ---
 
-## 05 / GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Hadolking&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=CCCCCC"/>
-
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Hadolking&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC"/>
-
-<br/><br/>
-
----
-
 <div align="center">
 
 ### Building Intelligence That Acts.
